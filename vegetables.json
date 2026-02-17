@@ -1,0 +1,14 @@
+{
+  "Leafy": [
+    {"name": "Spinach", "price": 20},
+    {"name": "Lettuce", "price": 25}
+  ],
+  "Ground": [
+    {"name": "Potato", "price": 15},
+    {"name": "Carrot", "price": 18}
+  ],
+  "Iron-rich": [
+    {"name": "Beetroot", "price": 22},
+    {"name": "Broccoli", "price": 30}
+  ]
+}
